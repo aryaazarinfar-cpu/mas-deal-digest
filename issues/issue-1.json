@@ -1,0 +1,159 @@
+{
+  "issue": 1,
+  "label": "Dec 11–17, 2026",
+  "start": "2026-12-11",
+  "end": "2026-12-17",
+  "headline": "Buyers went where demand is dependable",
+  "deck": "Deal volume fell sharply in November, yet sponsors still bought into licensing courses, freight financing and defense parts, where demand is easier to count on.",
+  "ohio": "Two Cleveland private equity firms were behind deals this week: Edgewater Capital Partners and Blue Point Capital Partners.",
+  "deals": [
+    {
+      "buyer": "Edgewater Capital Partners",
+      "verb": "has acquired",
+      "target": "Cobalt Enterprises",
+      "icon": "aerospace",
+      "sector": "Precision-machined parts and metal finishing for defense, aerospace and space",
+      "type": "platform",
+      "date": "December 14, 2026",
+      "size": "Undisclosed",
+      "advisers": "",
+      "why": [
+        "Edgewater is a Cleveland firm that buys specialty industrial, materials and chemical companies. Cobalt gives it a founder-led machining and metal-finishing business that already holds the credentials aerospace and defense customers require, including AS9100 certification and ITAR registration.",
+        "The stated plan is growth: more capacity and more capabilities to meet rising demand. Edgewater also brought in a CEO it knows. Mark Miklos ran an earlier Edgewater company and led defense and space at Spirit AeroSystems. Founder Fred Schule stays on as president."
+      ],
+      "question": "Edgewater brought in a CEO it has worked with before and kept the founder as president. What does that pairing tell you about its plan for Cobalt?",
+      "facts": [
+        {"label": "Target", "value": "Arlington, Washington; founded 2004"},
+        {"label": "Buyer", "value": "Private equity firm in Cleveland, Ohio"},
+        {"label": "Leadership", "value": "Mark Miklos joins as CEO; founder Fred Schule remains president"}
+      ],
+      "sources": [
+        {"name": "Pulse 2.0", "url": "https://pulse2.com/edgewater-capital-partners-acquires-cobalt-enterprises-and-names-mark-miklos-as-ceo/"},
+        {"name": "Fundz", "url": "https://app.fundz.net/acquisitions/edgewater-capital-partners-acquires-cobalt-enterprises-d805"}
+      ]
+    },
+    {
+      "buyer": "Mill Point Capital",
+      "verb": "has acquired",
+      "target": "Aceable",
+      "icon": "education",
+      "sector": "Online courses for driver's licenses and professional licenses",
+      "type": "platform",
+      "date": "December 14, 2026",
+      "size": "Undisclosed",
+      "advisers": "Baird advised Aceable",
+      "why": [
+        "Aceable sells the courses people must take to get licensed. It started in driver's education and has added real estate, insurance and mortgage licensing, helped by its 2024 purchase of Real Estate Institute. More than 20 million people have used it, and it adds about 1.5 million learners a year.",
+        "Licensing and compliance rules keep that demand coming back, and Mill Point said it liked that learners return after their first course. Blake Garrett stays in charge as CEO."
+      ],
+      "question": "Aceable's earlier backers included venture and growth investors. What usually changes when a buyout firm takes control, and where could add-on acquisitions fit?",
+      "facts": [
+        {"label": "Target", "value": "Austin, Texas"},
+        {"label": "Buyer", "value": "New York private equity firm focused on the lower middle market"},
+        {"label": "Earlier backers", "value": "HGGC, Sageview Capital, Silverton Partners and others"},
+        {"label": "Advisers", "value": "Baird (financial adviser to Aceable); McDermott Will & Schulte (legal counsel to Mill Point)"}
+      ],
+      "sources": [
+        {"name": "Dealroom", "url": "https://dealroom.co/news/181740-mill-point-buys-austin-edtech-aceable-to-expand-licensing-push/"},
+        {"name": "IT Brief", "url": "https://itbrief.co.uk/story/mill-point-buys-aceable-as-garrett-stays-in-charge"},
+        {"name": "Baird", "url": "https://www.rwbaird.com/transactions/investment-banking/dealcard/6840/"},
+        {"name": "McDermott Will & Schulte", "url": "https://www.mcdermottlaw.com/news/mcdermott-will-schulte-advises-mill-point-capital-on-its-acquisition-of-aceable/"}
+      ]
+    },
+    {
+      "buyer": "TJC",
+      "verb": "has acquired a majority stake in",
+      "target": "OTR Solutions",
+      "icon": "freight",
+      "sector": "Freight financing and payments technology for trucking companies",
+      "type": "secondary",
+      "date": "December 15, 2026",
+      "size": "Undisclosed",
+      "advisers": "Piper Sandler and Evercore advised OTR Solutions; Stifel advised TJC",
+      "why": [
+        "OTR provides financing, payments and software to small and mid-sized trucking companies. Summit Partners invested in 2021 and helped build it into a broader freight finance platform. Its client count has roughly tripled since 2020, even through a weak freight market.",
+        "TJC, formerly The Jordan Company, already owns Echo Global Logistics, so it knows the industry. Summit sold control but kept a minority stake, and CEO Fritz Owens and his team stay on."
+      ],
+      "question": "Why would Summit sell control but keep a minority stake? And how could owning Echo Global Logistics help TJC create value at OTR?",
+      "facts": [
+        {"label": "Target", "value": "Roswell, Georgia"},
+        {"label": "Seller", "value": "Summit Partners, which keeps a minority stake"},
+        {"label": "Buyer", "value": "New York private equity firm, formerly The Jordan Company"},
+        {"label": "Advisers", "value": "Piper Sandler and Evercore (OTR Solutions); Stifel (TJC)"}
+      ],
+      "sources": [
+        {"name": "Summit Partners", "url": "https://www.summitpartners.com/news/tjc-acquires-majority-stake-in-otr-solutions-from-summit-partners"},
+        {"name": "FreightWaves", "url": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global"},
+        {"name": "FF News", "url": "https://ffnews.com/news/tjc-acquires-majority-stake-in-otr-solutions-from-summit-partners-b08d1ac2"}
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "buyer": "Tritium Partners",
+      "target": "Health Advocates",
+      "icon": "healthcare",
+      "type": "platform",
+      "note": "A revenue cycle management services provider gets a new sponsor, with capital to grow on its own and through acquisitions.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-11-17-2026/"}
+    },
+    {
+      "buyer": "Brimar Industries",
+      "target": "5S Supplies",
+      "icon": "safety",
+      "type": "addon",
+      "note": "Blue Point Capital's safety products platform adds a Tennessee maker of floor marking and shop-floor organization products it can cross-sell.",
+      "source": {"name": "Dealroom", "url": "https://dealroom.co/news/182129-brimar-buys-5s-supplies-pushing-its-safety-platform-onto-the-shop-floor/"}
+    },
+    {
+      "buyer": "Restoration Alliance",
+      "target": "ServiceMaster Restoration by ORC",
+      "icon": "construction",
+      "type": "addon",
+      "note": "The first add-on for a platform backed by Hidden River Capital and Taurus Capital Partners takes it into Arizona.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-11-17-2026/"}
+    },
+    {
+      "buyer": "Functional Devices",
+      "target": "Signtex Lighting",
+      "icon": "electrical",
+      "type": "addon",
+      "note": "L Squared Capital's portfolio company buys a Maryland maker of emergency lighting and exit signs.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-11-17-2026/"}
+    },
+    {
+      "buyer": "Europe Snacks",
+      "target": "TBM Snacks",
+      "icon": "food",
+      "type": "addon",
+      "note": "One Rock Capital's snack maker buys a family-owned Polish producer to enter Poland and expand across Central and Eastern Europe.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-11-17-2026/"}
+    },
+    {
+      "buyer": "Deloitte",
+      "target": "Thinktiv",
+      "icon": "consulting",
+      "type": "strategic",
+      "note": "Deloitte adds commercial, product and financial due diligence capability for its private equity clients.",
+      "source": {"name": "Mergers & Acquisitions", "url": "https://themiddlemarket.com/latest-news/deloitte-acquires-thinktiv"}
+    }
+  ],
+  "concept": {
+    "term": "Secondary buyout",
+    "seen": "Seen this week in TJC and OTR Solutions",
+    "body": [
+      "A secondary buyout is a sale from one private equity firm to another, instead of to a corporate buyer or the public markets.",
+      "The seller sometimes rolls part of its stake. It gives up control but keeps a minority piece, so it shares in any future gains. Summit Partners did that with OTR Solutions.",
+      "A roll signals that the seller still believes in the business. It can also close the gap when buyer and seller disagree on price."
+    ],
+    "steps": [
+      {"when": "2021", "what": "Summit Partners invests in OTR"},
+      {"when": "2021 to 2026", "what": "OTR grows into a broader freight finance platform"},
+      {"when": "December 2026", "what": "TJC buys control and Summit keeps a minority stake"}
+    ]
+  },
+  "context": [
+    {"name": "Mergers & Acquisitions: middle-market M&A in November", "url": "https://www.themiddlemarket.com/sector/private-equity"},
+    {"name": "Middle Market Growth: PE Weekly, Dec. 11 to 17", "url": "https://middlemarketgrowth.org/pe-weekly-december-11-17-2026/"}
+  ]
+}

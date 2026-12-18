@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAS Deal Digest</title>
+<meta name="claude:search" content="A weekly deal digest for a university mergers and acquisitions society. Each issue shows the week's top three private equity and middle-market deals as tombstone-style announcements with sector icons, then explains why each deal happened, with discussion questions, quick hits, a concept of the week and an archive of past issues. Scarlet, black and white, like a financial newspaper front page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script id="webfonts">
+// Fonts are added by script so a slow font server never holds up the page; the fallback faces show until they arrive.
+{const f=document.createElement('link');f.rel='stylesheet';f.href='https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Libre+Franklin:ital,wght@0,400..800;1,400..800&display=swap';document.head.appendChild(f)}
+</script>
+<style>
+/* Layout idea: a scarlet front page that pins the week's three deals across the fold as tombstones,
+   the announcement format banks print when a deal closes. Analysis runs below in quiet flush-left columns.
+   The tombstones are the only ruled, centered objects on the page.
+   How the page works: this file is the template. Each issue is a data file in issues/, listed in issues/index.json. */
+:root{color-scheme:light dark;
+--red:#ba0c2f;--paper:#fff;--print:#111;
+--bg:light-dark(#fff,#181415);--ink:light-dark(#141414,#f4eeee);--mute:light-dark(#5b5f63,#b8afb1);
+--mist:light-dark(#eceef0,#241d1f);--line:light-dark(#d3d7da,#40373a);--link:light-dark(#ba0c2f,#ff8a9b);
+--serif:"Bodoni Moda",Didot,"Bodoni MT","Times New Roman",serif;
+--sans:"Libre Franklin","Franklin Gothic Medium","Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--sans);overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1,h2,h3{text-wrap:balance}
+ul,ol{list-style:none}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+svg{flex:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.to{display:inline-block;vertical-align:-.14em;color:var(--link)}
+.pair{display:inline-block}
+.disc{width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{background:var(--red);color:#fff;position:relative;z-index:6}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding-block:8px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}
+.brand span{display:grid;line-height:1.2}
+.brand b{font-weight:700;font-size:15.5px}
+.brand small{font-size:13.5px;opacity:.88}
+.links{display:flex;gap:2px;margin-inline:-11px;overflow-x:auto}
+.links a{flex:none;padding:12px 11px;font-size:14.5px;font-weight:600;line-height:20px;text-decoration:none;border-radius:999px}
+.links a:hover{background:rgba(255,255,255,.16)}
+@media(min-width:900px){.bar{position:sticky;top:0}}
+</style>
+<nav class="bar"><div class="wrap">
+<a class="brand" href="#top" aria-label="MAS Deal Digest, back to top">
+<svg width="46" height="31" viewBox="0 0 48 32" aria-hidden="true"><circle cx="17" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="31" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M24 7.5A11 11 0 0 1 24 24.5 11 11 0 0 1 24 7.5Z" fill="currentColor"/></svg>
+<span><b>Mergers &amp; Acquisitions Society</b><small>at Ohio State</small></span></a>
+<div class="links"><a href="#deals">Top deals</a><a href="#quick-hits">Quick hits</a><a href="#concept">Concept</a><a href="#archive">Archive</a></div>
+</div></nav>
+
+<style>
+.hero{background:var(--red);color:#fff;position:relative}
+.art{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.art svg{position:absolute;top:-150px;right:-180px;width:860px;max-width:none;height:auto;fill:#000;fill-opacity:.1}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-areas:"text mix" "tombs tombs";column-gap:56px;align-items:end}
+.text{grid-area:text;padding-block:34px 30px}
+.date{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px;font-weight:600;margin-bottom:16px}
+.date b{background:#fff;color:var(--red);padding:3px 11px;border-radius:999px;font-weight:700}
+.hero h1{font:700 clamp(36px,5.4vw,56px)/1.03 var(--serif);letter-spacing:-.012em}
+.deck{font-size:17.5px;line-height:1.5;margin-top:16px;max-width:56ch}
+.mix{grid-area:mix;display:grid;gap:11px;font-size:14.5px;line-height:1.45;border-top:1px solid rgba(255,255,255,.5);padding-top:16px;margin-bottom:30px}
+.cap{font-weight:700;font-size:15.5px}
+.mbar{display:flex;gap:3px;height:16px}
+.mbar i{background:#fff}
+.mix ul{display:flex;flex-wrap:wrap;gap:4px 18px;font-weight:600}
+.mix li{display:flex;align-items:center;gap:7px}
+.sw{width:11px;height:11px;background:#fff}
+.mbar i:nth-child(2),.mix li:nth-child(2) .sw{opacity:.7}
+.mbar i:nth-child(3),.mix li:nth-child(3) .sw{opacity:.45}
+.mbar i:nth-child(n+4),.mix li:nth-child(n+4) .sw{opacity:.28}
+.ohio{display:flex;gap:8px;align-items:flex-start}
+.ohio svg{margin-top:2px}
+.tombs{grid-area:tombs;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-top:34px;margin-bottom:-76px;position:relative;z-index:1}
+.tomb{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;text-decoration:none;background:var(--paper);color:var(--print);border:1px solid var(--print);padding:46px 24px 24px}
+.tomb::before{content:"";position:absolute;inset:5px;border:1px solid var(--print);pointer-events:none}
+.seal{position:absolute;top:-29px;left:50%;margin-left:-29px;width:58px;height:58px;border-radius:50%;background:var(--print);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 4px var(--paper)}
+.nm{font:700 24px/1.12 var(--serif);letter-spacing:-.006em;text-wrap:balance}
+.vb{font:italic 400 16px/1.3 var(--serif)}
+.tg{font:700 31px/1.06 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+.ds{font-size:14.5px;line-height:1.4;max-width:31ch;margin-top:8px}
+.amt{font:700 26px/1.1 var(--serif);margin-top:8px}
+.mt{display:grid;justify-items:center;gap:3px;font-size:14px;line-height:1.4;margin-top:auto;padding-top:14px}
+.mt::before{content:"";width:44px;height:1px;background:var(--print);margin-bottom:9px}
+.mt em{font:italic 400 15px/1.35 var(--serif);margin-top:4px;max-width:30ch}
+.cta{font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;margin-top:12px}
+.tomb:hover .cta{color:var(--red)}
+@media(max-width:980px){
+.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "tombs" "mix"}
+.text{padding-block:22px 0}
+.tombs{grid-template-columns:minmax(0,1fr);gap:50px;margin-bottom:0;padding-top:54px}
+.mix{margin-block:34px 38px}
+.art svg{width:560px;top:-90px;right:-150px}
+}
+</style>
+<header class="hero" id="top">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 900 600"><circle cx="330" cy="300" r="270"/><circle cx="570" cy="300" r="270"/></svg></div>
+<div class="wrap">
+<div class="text">
+<p class="date" id="date"></p>
+<h1 id="headline">MAS Deal Digest</h1>
+<p class="deck" id="deck">Loading this week's issue.</p>
+</div>
+<div class="mix" id="mix"></div>
+<div class="tombs" id="tombs"></div>
+</div>
+</header>
+
+<main>
+<style>
+.sec h2{font:700 clamp(28px,3.8vw,40px)/1.08 var(--serif);letter-spacing:-.01em}
+.deals{padding-block:140px 28px}
+.deal{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px 56px;padding-block:34px;border-top:1px solid var(--ink);margin-top:30px}
+.deal+.deal{margin-top:0}
+.deal header{grid-column:1/-1;display:flex;align-items:center;gap:14px}
+.deal h3{font:700 clamp(23px,2.7vw,29px)/1.15 var(--serif);letter-spacing:-.006em}
+.why{display:grid;gap:14px;align-content:start}
+.why>p{max-width:66ch}
+.take{background:var(--red);color:#fff;padding:20px 22px;display:grid;gap:14px;margin-top:6px}
+.by{display:flex;align-items:center;gap:12px}
+.av{width:44px;height:44px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.by b{display:block;font:700 21px/1.1 var(--serif)}
+.by span{font-size:14px}
+.take dl{display:grid;gap:12px}
+.take dt{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px}
+.take dd{margin-top:2px;max-width:64ch}
+.ask{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;background:var(--mist);padding:18px 20px;margin-top:6px}
+.ask svg{color:var(--link);margin-top:2px}
+.ask b{font-size:14.5px;font-weight:700}
+.ask p{font:italic 500 19.5px/1.36 var(--serif);margin-top:4px}
+.side{display:grid;gap:16px;align-content:start}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);font-size:15px;border-top:1px solid var(--line)}
+.facts dt,.facts dd{padding:10px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute);padding-right:18px}
+.facts dd{font-weight:600}
+.src{font-size:14px;color:var(--mute)}
+.src a{color:var(--link)}
+@media(max-width:980px){.deals{padding-block:52px 12px}}
+@media(max-width:900px){.deal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec deals" id="deals"><div class="wrap">
+<h2>Why these deals happened</h2>
+<div id="deallist"></div>
+</div></section>
+
+<style>
+.hits{background:var(--mist);padding-block:56px}
+.hits ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.hits li{background:var(--bg);padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start}
+.hits li:last-child:nth-child(odd){grid-column:1/-1}
+.hits .disc{width:42px;height:42px;background:none;color:var(--link);border:1.5px solid currentColor}
+.hits b{display:block;font-weight:700;line-height:1.3}
+.hits p{font-size:15px;margin-top:3px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font-size:13.5px;margin-top:8px;color:var(--mute)}
+.meta a{color:var(--link)}
+@media(max-width:900px){.hits ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec hits" id="quick-hits"><div class="wrap">
+<h2>Quick hits</h2>
+<ul id="hitlist"></ul>
+</div></section>
+
+<style>
+.concept{background:#000;color:#fff;padding-block:60px}
+.concept .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:26px 56px}
+.lab{display:flex;align-items:center;gap:9px;font-weight:600;font-size:15px;margin-bottom:12px}
+.concept h2{font-size:clamp(34px,4.8vw,50px)}
+.seen{margin-top:14px;font-size:15px;opacity:.82}
+.cb{display:grid;gap:14px;font-size:17.5px;line-height:1.55;align-content:start}
+.cb p{max-width:60ch}
+.steps{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:14px;font-size:15px;line-height:1.4}
+.steps li{position:relative;border-top:2px solid #fff;padding:16px 18px 0 0}
+.steps li::before{content:"";position:absolute;left:0;top:-8px;width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:0 0 0 2px #fff}
+.steps b{display:block;font:700 21px/1.2 var(--serif);margin-bottom:3px}
+@media(max-width:900px){.concept .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-top:0;border-left:2px solid #fff;padding:0 0 18px 22px}.steps li:last-child{padding-bottom:0}.steps li::before{left:-8px;top:3px}}
+</style>
+<section class="sec concept" id="concept"><div class="wrap">
+<div><p class="lab" id="lab"></p><h2 id="term"></h2><p class="seen" id="seen"></p></div>
+<div class="cb" id="cbody"></div>
+<ol class="steps" id="steps"></ol>
+</div></section>
+
+<style>
+.arch{padding-block:56px}
+.arch ol{margin-top:20px;border-top:1px solid var(--ink)}
+.arch a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.no{font:700 22px/1.2 var(--serif);color:var(--link);white-space:nowrap}
+.arch b{font-weight:700}
+.arch small{display:block;font-size:14px;color:var(--mute)}
+.now{font-size:13.5px;font-weight:700;color:var(--link);white-space:nowrap}
+.arch a:hover b{text-decoration:underline}
+@media(max-width:560px){.arch a{grid-template-columns:auto minmax(0,1fr)}.now{grid-column:2}}
+</style>
+<section class="sec arch" id="archive"><div class="wrap">
+<h2>Every issue</h2>
+<ol id="archlist"></ol>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--red);color:#fff;padding-block:48px 38px;font-size:15px;line-height:1.5}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 48px}
+footer h3{font:700 21px/1.2 var(--serif);margin-bottom:8px}
+.sig{font:700 28px/1.1 var(--serif);margin:12px 0 8px}
+footer ul{display:grid;gap:6px;margin-top:8px}
+.fine{grid-column:1/-1;font-size:13.5px;border-top:1px solid rgba(255,255,255,.45);padding-top:16px}
+@media(max-width:900px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="wrap">
+<div>
+<svg width="58" height="39" viewBox="0 0 48 32" aria-hidden="true"><circle cx="17" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="31" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 7.5A11 11 0 0 1 24 24.5 11 11 0 0 1 24 7.5Z" fill="currentColor"/></svg>
+<p class="sig">MAS Deal Digest</p>
+<p>A weekly read on private-company deals from the Mergers &amp; Acquisitions Society at Ohio State.</p>
+</div>
+<div>
+<h3>How it's made</h3>
+<p>Edited by Arya Azarinfar, founder and president. Every Monday an AI research agent screens the week's deals against MAS criteria and drafts the issue from public sources, which are linked on every deal. Anything marked MAS take is written by a member.</p>
+</div>
+<div>
+<h3>Sources</h3>
+<p>Every deal links to its own sources. Market context for this issue:</p>
+<ul id="context"></ul>
+</div>
+<p class="fine">Deal terms are listed as undisclosed when the parties did not announce them. The explanation under each deal combines what the companies said with the digest's own read. For education only, not investment advice. Icons by Lucide.</p>
+</div></footer>
+
+<script src="icons.js"></script>
+<script>
+{
+const I=window.MAS_ICONS||{};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const web=u=>/^https?:\/\//i.test(String(u??''))?esc(u):'#';
+const list=v=>Array.isArray(v)?v:v?[v]:[];
+const ic=(n,s=20,w=1.8)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]||I['circle-dot']||''}</svg>`;
+
+// Sector keys an issue file may use in "icon", and the symbol each one shows.
+const SECTOR={aerospace:'plane',defense:'shield',education:'graduation-cap',freight:'truck',healthcare:'heart-pulse',industrials:'factory',technology:'cpu',software:'code',consumer:'shopping-bag',food:'utensils',services:'briefcase',finance:'landmark',insurance:'umbrella',energy:'zap',realestate:'building-2',construction:'hammer',safety:'hard-hat',electrical:'lightbulb',media:'newspaper',auto:'car',chemicals:'flask-conical',environment:'leaf',consulting:'users',retail:'store',distribution:'package',telecom:'radio-tower',agriculture:'wheat'};
+// Deal-type keys an issue file may use in "type": label and symbol.
+const TYPE={platform:['Platform buyout','layers'],addon:['Add-on','puzzle'],secondary:['Secondary buyout','repeat'],strategic:['Strategic deal','handshake'],carveout:['Carve-out','scissors'],takeprivate:['Take-private','lock'],merger:['Merger','git-merge'],growth:['Growth investment','trending-up'],exit:['Exit','log-out']};
+const sector=(k,s)=>ic(SECTOR[k]||'circle-dot',s);
+const type=k=>TYPE[k]||['Deal','circle-dot'];
+const priced=d=>!!d.size&&!/undisclosed|not disclosed/i.test(d.size);
+const paras=v=>list(v).map(p=>`<p>${esc(p)}</p>`).join('');
+const links=v=>list(v).filter(s=>s&&s.url).map(s=>`<a href="${web(s.url)}">${esc(s.name||'Source')}</a>`).join(', ');
+const arrow=s=>`<span class="to">${ic('arrow-right',s,2)}</span>`;
+
+const take=t=>{
+  const initials=String(t.by||'MAS').split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase();
+  const rows=[['Thesis','target',t.thesis],['Value creation','trending-up',t.value],['Risk','triangle-alert',t.risk]].filter(r=>r[2]);
+  return `<div class="take"><div class="by"><span class="av">${esc(initials)}</span><div><b>MAS take</b><span>${esc(t.by||'MAS member')}${t.role?', '+esc(t.role):''}</span></div></div>${rows.length?`<dl>${rows.map(r=>`<div><dt>${ic(r[1],18)}${r[0]}</dt><dd>${esc(r[2])}</dd></div>`).join('')}</dl>`:''}${paras(t.text)}</div>`;
+};
+
+let man=[],cur=0;
+
+function draw(x,n){
+  const latest=man[0],deals=list(x.deals),hits=list(x.hits),all=[...deals,...hits];
+  $('date').innerHTML=`<b>Issue ${esc(n)}</b><span>Week of ${esc(x.label)}</span>`+(latest&&latest.issue!==n?`<a href="#issue-${esc(latest.issue)}">Read the latest issue</a>`:'');
+  $('headline').textContent=x.headline||'MAS Deal Digest';
+  $('deck').textContent=x.deck||'';
+
+  const count={};
+  all.forEach(d=>{const k=TYPE[d.type]?d.type:'other';count[k]=(count[k]||0)+1});
+  const mix=Object.entries(count).sort((a,b)=>b[1]-a[1]);
+  const name=(k,q)=>q+' '+(k==='other'?'other deal':type(k)[0].toLowerCase())+(q>1?'s':'');
+  const np=all.filter(priced).length;
+  $('mix').innerHTML=all.length?`<p class="cap">This issue's ${all.length} deals by type</p><div class="mbar">${mix.map(m=>`<i style="flex:${m[1]} 1 0"></i>`).join('')}</div><ul>${mix.map(m=>`<li><span class="sw"></span>${esc(name(m[0],m[1]))}</li>`).join('')}</ul><p>${np?`${np} of the ${all.length} deals disclosed a price. Private buyers rarely say what they paid, so each one is a useful comparison.`:`None of the ${all.length} deals disclosed a price, which is normal when private companies change hands.`}</p>${x.ohio?`<p class="ohio">${ic('map-pin',18)}<span><b>Ohio angle.</b> ${esc(x.ohio)}</span></p>`:''}`:'';
+
+  $('tombs').innerHTML=deals.map((d,i)=>{const t=type(d.type);return `<a class="tomb" href="#deal-${i+1}"><span class="seal">${sector(d.icon,27)}</span><span class="nm">${esc(d.buyer)}</span><span class="vb">${esc(d.verb||'has acquired')}</span><span class="tg">${esc(d.target)}</span>${d.sector?`<span class="ds">${esc(d.sector)}</span>`:''}${priced(d)?`<span class="amt">${esc(d.size)}</span>`:''}<span class="mt"><span class="chip">${ic(t[1],16)}${esc(t[0])}</span>${d.date?`<span>${esc(d.date)}</span>`:''}${priced(d)?'':'<span>Terms undisclosed</span>'}${d.advisers?`<em>${esc(d.advisers)}</em>`:''}</span><span class="cta">Why it happened</span></a>`}).join('');
+
+  $('deallist').innerHTML=deals.map((d,i)=>`<article class="deal" id="deal-${i+1}"><header><span class="disc">${sector(d.icon,24)}</span><h3 aria-label="${esc(d.buyer)} and ${esc(d.target)}">${esc(d.buyer)} <span class="pair">${arrow(22)} ${esc(d.target)}</span></h3></header><div class="why">${paras(d.why)}${d.take?take(d.take):''}${d.question?`<div class="ask">${ic('message-circle',26)}<div><b>Discuss at the meeting</b><p>${esc(d.question)}</p></div></div>`:''}</div><div class="side">${list(d.facts).length?`<dl class="facts">${list(d.facts).map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd>`).join('')}</dl>`:''}${list(d.sources).length?`<p class="src">Sources: ${links(d.sources)}</p>`:''}</div></article>`).join('');
+  $('deals').hidden=!deals.length;
+
+  $('hitlist').innerHTML=hits.map(h=>{const t=type(h.type);return `<li><span class="disc">${sector(h.icon,21)}</span><div><b>${esc(h.buyer)} <span class="pair">${arrow(16)} ${esc(h.target)}</span></b><p>${esc(h.note)}</p><div class="meta"><span class="chip">${ic(t[1],15)}${esc(t[0])}</span>${h.source&&h.source.url?`<a href="${web(h.source.url)}">${esc(h.source.name||'Source')}</a>`:''}</div></div></li>`}).join('');
+  $('quick-hits').hidden=!hits.length;
+
+  const k=x.concept;
+  $('concept').hidden=!k;
+  if(k){
+    $('lab').innerHTML=ic('book-open',20)+'Concept of the week';
+    $('term').textContent=k.term||'';
+    $('seen').textContent=k.seen||'';
+    $('cbody').innerHTML=paras(k.body);
+    $('steps').innerHTML=list(k.steps).map(s=>`<li><b>${esc(s.when)}</b>${esc(s.what)}</li>`).join('');
+    $('steps').hidden=!list(k.steps).length;
+  }
+
+  $('archlist').innerHTML=man.map(e=>`<li><a href="#issue-${esc(e.issue)}"${e.issue===n?' aria-current="page"':''}><span class="no">Issue ${esc(e.issue)}</span><span><b>${esc(e.headline)}</b><small>Week of ${esc(e.label)}</small>${list(e.targets).length?`<small>Top deals: ${esc(list(e.targets).join(', '))}</small>`:''}${e.concept?`<small>Concept: ${esc(e.concept)}</small>`:''}</span>${e.issue===n?'<span class="now">Reading now</span>':''}</a></li>`).join('');
+  $('context').innerHTML=list(x.context).filter(s=>s&&s.url).map(s=>`<li><a href="${web(s.url)}">${esc(s.name||'Source')}</a></li>`).join('');
+}
+
+const wanted=()=>{const m=/^#issue-(\d+)$/.exec(location.hash);return m?+m[1]:0};
+const fail=()=>{$('deck').textContent='This issue could not load. Reload the page to try again.'};
+
+async function show(n,toTop){
+  const e=man.find(x=>x.issue===n)||man[0];
+  if(!e||e.issue===cur)return;
+  const file=/^issues\/[\w.-]+\.json$/.test(e.file||'')?e.file:`issues/issue-${e.issue}.json`;
+  try{
+    const r=await fetch(file,{cache:'no-cache'});
+    if(!r.ok)throw new Error(r.status);
+    draw(await r.json(),e.issue);
+    cur=e.issue;
+    if(toTop)scrollTo(0,0);
+  }catch(err){fail()}
+}
+
+addEventListener('hashchange',()=>{const n=wanted();if(n)show(n,true)});
+fetch('issues/index.json',{cache:'no-cache'})
+  .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+  .then(m=>{man=list(m).filter(e=>e&&e.issue).sort((a,b)=>b.issue-a.issue);return show(wanted()||(man[0]&&man[0].issue))})
+  .then(()=>{const id=location.hash.slice(1),el=id&&!wanted()&&$(id);if(el)el.scrollIntoView()})
+  .catch(fail);
+}
+</script>
+</body>
+</html>
