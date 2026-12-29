@@ -1,0 +1,152 @@
+{
+  "issue": 2,
+  "label": "Dec 21–27, 2026",
+  "start": "2026-12-21",
+  "end": "2026-12-27",
+  "headline": "Three ways to change owners in one holiday week",
+  "deck": "A public company agreed to go private, a buyer took one brand family out of a larger company, and a PE firm sold a company from one of its funds to another.",
+  "ohio": "Cleveland's SIFCO Industries agreed to be taken private by Arcline Investment Management.",
+  "deals": [
+    {
+      "buyer": "Arcline Investment Management",
+      "verb": "has agreed to take private",
+      "target": "SIFCO Industries",
+      "icon": "aerospace",
+      "sector": "Forged and machined parts for aerospace, defense and energy",
+      "type": "takeprivate",
+      "date": "December 22, 2026",
+      "size": "About $230 million",
+      "advisers": "",
+      "why": [
+        "SIFCO is a Cleveland company that forges and machines parts for aerospace and defense customers. Its board ran a review of strategic alternatives and chose to sell to Arcline, a private investment firm with more than $30 billion under management. Shareholders get $32.34 a share in cash, about 90% above the stock's 30-day average price before the deal.",
+        "Arcline already owns other casting and forging businesses, including American Casting Company and Thompson Aluminum, and says it will invest in SIFCO's capacity to meet rising demand. SIFCO's sales grew 26% in fiscal 2026 to $106.8 million. The deal is expected to close by the end of March 2027, after which SIFCO's shares stop trading."
+      ],
+      "question": "Arcline is paying a 90% premium over the recent share price. What would have to be true about SIFCO's future, or about Arcline's other forging companies, for that price to make sense?",
+      "facts": [
+        {"label": "Target", "value": "Cleveland, Ohio; listed on NYSE American until the deal closes"},
+        {"label": "Buyer", "value": "Private investment firm with more than $30 billion under management"},
+        {"label": "Price", "value": "$32.34 per share in cash, enterprise value about $230 million"},
+        {"label": "Recent results", "value": "Fiscal 2026 sales of $106.8 million (up 26%); adjusted EBITDA of $17.9 million"},
+        {"label": "Timing", "value": "Expected to close by the end of March 2027, pending a shareholder vote"}
+      ],
+      "sources": [
+        {"name": "SIFCO press release (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0000090168/000162828026080771/ex991jointpressrelease.htm"},
+        {"name": "Dealroom", "url": "https://dealroom.co/news/184176-arcline-to-take-sifco-private-in-230m-aerospace-buyout/"},
+        {"name": "The Financial", "url": "https://finchannel.com/?p=146033"}
+      ]
+    },
+    {
+      "buyer": "Masco",
+      "verb": "has acquired",
+      "target": "Liquid Nails, Homax and Mulco",
+      "icon": "construction",
+      "sector": "Construction adhesives, sealants and wall texture products",
+      "type": "carveout",
+      "date": "December 22, 2026",
+      "size": "About $725 million",
+      "advisers": "J.P. Morgan advised Masco",
+      "why": [
+        "The Pittsburgh Paints Co., owned by private equity firm American Industrial Partners, sold its adhesives, sealants and restoration brands to Masco. Masco is adding them to Behr, its paint company, to sell more products to the same contractors and do-it-yourself shoppers. The brands are sold in more than 20,000 stores and dealers.",
+        "Both sides are narrowing their focus. Pittsburgh Paints is now a pure paints, stains and coatings company. Masco sold its BrassCraft plumbing business earlier the same month. Masco expects the new brands to add nearly $200 million in yearly sales, and it paid with cash on hand and borrowing."
+      ],
+      "question": "American Industrial Partners bought this business as part of PPG's paint unit in 2024 and has now sold off one piece. Why might selling a piece be worth more than keeping it?",
+      "facts": [
+        {"label": "Buyer", "value": "Masco, Livonia, Michigan, through its Behr Paint Company"},
+        {"label": "Seller", "value": "The Pittsburgh Paints Co., a portfolio company of American Industrial Partners"},
+        {"label": "Business", "value": "Liquid Nails, Homax and Mulco brands, plus a plant in Temple, Texas"},
+        {"label": "Advisers", "value": "J.P. Morgan and Davis Polk (Masco); Ropes & Gray (Pittsburgh Paints)"}
+      ],
+      "sources": [
+        {"name": "Masco press release", "url": "https://www.businesswire.com/news/home/20261222321841/en/Masco-Buys-Liquid-Nails-Sells-BrassCraft-Manufacturing-Company-to-Sharpen-Focus-on-Core-Brands"},
+        {"name": "Pittsburgh Paints press release", "url": "https://www.businesswire.com/news/home/20261222260175/en/"},
+        {"name": "PCI Magazine", "url": "https://www.pcimag.com/articles/115661-masco-buys-pittsburgh-paints-adhesives-business-for-725-million"}
+      ]
+    },
+    {
+      "buyer": "CIVC Partners",
+      "verb": "closed a continuation vehicle for",
+      "target": "Continuum Companies",
+      "icon": "realestate",
+      "sector": "Property management for homeowners associations",
+      "type": "secondary",
+      "date": "December 23, 2026",
+      "size": "Undisclosed",
+      "advisers": "",
+      "why": [
+        "Continuum manages homeowners associations, the groups that run neighborhoods and condo buildings. CIVC, a Chicago firm that invests in business services, backed it in 2022 to buy up smaller managers in a fragmented industry. Continuum completed 13 acquisitions in about a year.",
+        "Instead of selling Continuum to an outside buyer, CIVC moved it into a new fund set up just for this company, called a continuation vehicle. Its newest fund, Fund VII, also invested. CIVC said the goal is to support Continuum's next phase of growth."
+      ],
+      "question": "In a continuation vehicle, CIVC is effectively both the seller and the buyer. How can the investors in CIVC's old fund be sure they are getting a fair price?",
+      "facts": [
+        {"label": "Target", "value": "Conshohocken, Pennsylvania"},
+        {"label": "Buyer", "value": "CIVC Partners, Chicago private equity firm focused on business services"},
+        {"label": "Earlier backers", "value": "CIVC since October 2022, alongside CEO Marcus Mayo and management"},
+        {"label": "Advisers", "value": "Kirkland & Ellis (legal counsel to CIVC)"}
+      ],
+      "sources": [
+        {"name": "Kirkland & Ellis", "url": "https://www.kirkland.com/news/press-release/2026/12/kirkland-represents-civc-on-closing-of-single-asset-continuation-vehicle-and-new-fund-vii-investment"},
+        {"name": "Mergers & Acquisitions", "url": "https://www.themiddlemarket.com/latest-news/civc-closes-cv-for-continuum-companies"},
+        {"name": "CIVC (2022 investment)", "url": "https://www.civc.com/?p=2015"}
+      ]
+    }
+  ],
+  "hits": [
+    {
+      "buyer": "LDR Partners",
+      "target": "Rosa Operating",
+      "icon": "industrials",
+      "type": "platform",
+      "note": "A lower middle-market industrial investor buys a maker of boiler and heat-exchanger tubing sold as TEKtube, now renamed TEKtube Operating.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+    },
+    {
+      "buyer": "Cohere Beauty",
+      "target": "Velocity Production and Packaging",
+      "icon": "consumer",
+      "type": "addon",
+      "note": "CORE Industrial Partners' beauty contract manufacturer adds more production and packaging capacity for brands.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+    },
+    {
+      "buyer": "Stonebridge Partners",
+      "target": "Mason West",
+      "icon": "construction",
+      "type": "exit",
+      "note": "Gladstone Investment sells a maker of seismic restraint and vibration control products it backed in 2020.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+    },
+    {
+      "buyer": "GTCR",
+      "target": "Applied Systems",
+      "icon": "software",
+      "type": "secondary",
+      "note": "The week's large-cap deal: GTCR buys a majority stake in the insurance software company from Hellman & Friedman.",
+      "source": {"name": "Mergers & Acquisitions", "url": "https://www.themiddlemarket.com/latest-news/gtcr-buys-majority-stake-in-applied-systems-from-hellman-friedman"}
+    },
+    {
+      "buyer": "Bridge Green Upcycle",
+      "target": "Ampersand Power Systems",
+      "icon": "energy",
+      "type": "exit",
+      "note": "SER Capital Partners sells to a company that turns used lithium-ion batteries into energy storage, and takes a stake in the buyer.",
+      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+    }
+  ],
+  "concept": {
+    "term": "Continuation vehicle",
+    "seen": "Seen this week in CIVC and Continuum Companies",
+    "body": [
+      "A PE fund has a fixed life, usually about ten years, so it must sell its companies eventually. A continuation vehicle is a new fund the same firm sets up to buy one or more of those companies from the old fund.",
+      "Investors in the old fund choose: cash out now, or roll their stake into the new vehicle. New investors, often secondary funds, put up money to pay those who leave.",
+      "Firms use it when they think a company still has room to grow. The catch is a conflict of interest, since the firm sits on both sides of the sale, so these deals usually come with an outside price check."
+    ],
+    "steps": [
+      {"when": "2022", "what": "CIVC's fund invests in Continuum"},
+      {"when": "2022 to 2026", "what": "Continuum grows, partly through acquisitions"},
+      {"when": "December 2026", "what": "A new CIVC vehicle buys Continuum from the old fund"}
+    ]
+  },
+  "context": [
+    {"name": "Middle Market Growth: PE Weekly, Dec. 18 to 24", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+  ]
+}

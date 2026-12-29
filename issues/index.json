@@ -1,3 +1,4 @@
 [
+  {"issue": 2, "label": "Dec 21–27, 2026", "end": "2026-12-27", "headline": "Three ways to change owners in one holiday week", "targets": ["SIFCO Industries", "Liquid Nails, Homax and Mulco", "Continuum Companies"], "concept": "Continuation vehicle", "file": "issues/issue-2.json"},
   {"issue": 1, "label": "Dec 11–17, 2026", "end": "2026-12-17", "headline": "Buyers went where demand is dependable", "targets": ["Cobalt Enterprises", "Aceable", "OTR Solutions"], "concept": "Secondary buyout", "file": "issues/issue-1.json"}
 ]
