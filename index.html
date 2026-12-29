@@ -146,6 +146,15 @@ svg{flex:none}
 .facts dt{color:var(--mute);padding-right:18px}
 .facts dd{font-weight:600}
 .src{font-size:14px;color:var(--mute)}
+.num{border:2px solid var(--ink);padding:16px 18px;display:grid;gap:12px}
+.num h4{margin:0;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700}
+.num h4 svg{color:var(--link)}
+.num dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:12px 16px}
+.num dd{font:700 26px/1.1 var(--serif);font-variant-numeric:tabular-nums;color:var(--link)}
+.num dt{font-size:13.5px;font-weight:600;margin-top:3px}
+.num small{display:block;font-size:13px;color:var(--mute);line-height:1.35;margin-top:2px}
+.num p{font-size:14.5px;line-height:1.45}
+.num p b{display:block;font-size:13.5px}
 .src a{color:var(--link)}
 @media(max-width:980px){.deals{padding-block:52px 12px}}
 @media(max-width:900px){.deal{grid-template-columns:minmax(0,1fr)}}
@@ -264,6 +273,14 @@ const take=t=>{
   return `<div class="take"><div class="by"><span class="av">${esc(initials)}</span><div><b>MAS take</b><span>${esc(t.by||'MAS member')}${t.role?', '+esc(t.role):''}</span></div></div>${rows.length?`<dl>${rows.map(r=>`<div><dt>${ic(r[1],18)}${r[0]}</dt><dd>${esc(r[2])}</dd></div>`).join('')}</dl>`:''}${paras(t.text)}</div>`;
 };
 
+// "By the numbers": the price as multiples, worked from disclosed figures, plus what to check.
+const nums=n=>{
+  if(!n)return '';
+  const rows=list(n.rows),checks=[['What has to go right',n.right],['What could break it',n.risk],['Keep in mind',n.missing]].filter(c=>c[1]);
+  if(!rows.length&&!checks.length)return '';
+  return `<div class="num"><h4>${ic('trending-up',18)}By the numbers</h4>${rows.length?`<dl>${rows.map(r=>`<div><dd>${esc(r.value)}</dd><dt>${esc(r.label)}</dt>${r.math?`<small>${esc(r.math)}</small>`:''}</div>`).join('')}</dl>`:''}${checks.map(c=>`<p><b>${c[0]}</b>${esc(c[1])}</p>`).join('')}</div>`;
+};
+
 let man=[],cur=0;
 
 function draw(x,n){
@@ -281,7 +298,7 @@ function draw(x,n){
 
   $('tombs').innerHTML=deals.map((d,i)=>{const t=type(d.type);return `<a class="tomb" href="#deal-${i+1}"><span class="seal">${sector(d.icon,27)}</span><span class="nm">${esc(d.buyer)}</span><span class="vb">${esc(d.verb||'has acquired')}</span><span class="tg">${esc(d.target)}</span>${d.sector?`<span class="ds">${esc(d.sector)}</span>`:''}${priced(d)?`<span class="amt">${esc(d.size)}</span>`:''}<span class="mt"><span class="chip">${ic(t[1],16)}${esc(t[0])}</span>${d.date?`<span>${esc(d.date)}</span>`:''}${priced(d)?'':'<span>Terms undisclosed</span>'}${d.advisers?`<em>${esc(d.advisers)}</em>`:''}</span><span class="cta">Why it happened</span></a>`}).join('');
 
-  $('deallist').innerHTML=deals.map((d,i)=>`<article class="deal" id="deal-${i+1}"><header><span class="disc">${sector(d.icon,24)}</span><h3 aria-label="${esc(d.buyer)} and ${esc(d.target)}">${esc(d.buyer)} <span class="pair">${arrow(22)} ${esc(d.target)}</span></h3></header><div class="why">${paras(d.why)}${d.take?take(d.take):''}${d.question?`<div class="ask">${ic('message-circle',26)}<div><b>Discuss at the meeting</b><p>${esc(d.question)}</p></div></div>`:''}</div><div class="side">${list(d.facts).length?`<dl class="facts">${list(d.facts).map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd>`).join('')}</dl>`:''}${list(d.sources).length?`<p class="src">Sources: ${links(d.sources)}</p>`:''}</div></article>`).join('');
+  $('deallist').innerHTML=deals.map((d,i)=>`<article class="deal" id="deal-${i+1}"><header><span class="disc">${sector(d.icon,24)}</span><h3 aria-label="${esc(d.buyer)} and ${esc(d.target)}">${esc(d.buyer)} <span class="pair">${arrow(22)} ${esc(d.target)}</span></h3></header><div class="why">${paras(d.why)}${d.take?take(d.take):''}${d.question?`<div class="ask">${ic('message-circle',26)}<div><b>Discuss at the meeting</b><p>${esc(d.question)}</p></div></div>`:''}</div><div class="side">${nums(d.numbers)}${list(d.facts).length?`<dl class="facts">${list(d.facts).map(f=>`<dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd>`).join('')}</dl>`:''}${list(d.sources).length?`<p class="src">Sources: ${links(d.sources)}</p>`:''}</div></article>`).join('');
   $('deals').hidden=!deals.length;
 
   $('hitlist').innerHTML=hits.map(h=>{const t=type(h.type);return `<li><span class="disc">${sector(h.icon,21)}</span><div><b>${esc(h.buyer)} <span class="pair">${arrow(16)} ${esc(h.target)}</span></b><p>${esc(h.note)}</p><div class="meta"><span class="chip">${ic(t[1],15)}${esc(t[0])}</span>${h.source&&h.source.url?`<a href="${web(h.source.url)}">${esc(h.source.name||'Source')}</a>`:''}</div></div></li>`}).join('');

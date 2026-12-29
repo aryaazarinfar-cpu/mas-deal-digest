@@ -23,17 +23,63 @@
       ],
       "question": "Arcline is paying a 90% premium over the recent share price. What would have to be true about SIFCO's future, or about Arcline's other forging companies, for that price to make sense?",
       "facts": [
-        {"label": "Target", "value": "Cleveland, Ohio; listed on NYSE American until the deal closes"},
-        {"label": "Buyer", "value": "Private investment firm with more than $30 billion under management"},
-        {"label": "Price", "value": "$32.34 per share in cash, enterprise value about $230 million"},
-        {"label": "Recent results", "value": "Fiscal 2026 sales of $106.8 million (up 26%); adjusted EBITDA of $17.9 million"},
-        {"label": "Timing", "value": "Expected to close by the end of March 2027, pending a shareholder vote"}
+        {
+          "label": "Target",
+          "value": "Cleveland, Ohio; listed on NYSE American until the deal closes"
+        },
+        {
+          "label": "Buyer",
+          "value": "Private investment firm with more than $30 billion under management"
+        },
+        {
+          "label": "Price",
+          "value": "$32.34 per share in cash, enterprise value about $230 million"
+        },
+        {
+          "label": "Recent results",
+          "value": "Fiscal 2026 sales of $106.8 million (up 26%); adjusted EBITDA of $17.9 million"
+        },
+        {
+          "label": "Timing",
+          "value": "Expected to close by the end of March 2027, pending a shareholder vote"
+        }
       ],
       "sources": [
-        {"name": "SIFCO press release (SEC filing)", "url": "https://www.sec.gov/Archives/edgar/data/0000090168/000162828026080771/ex991jointpressrelease.htm"},
-        {"name": "Dealroom", "url": "https://dealroom.co/news/184176-arcline-to-take-sifco-private-in-230m-aerospace-buyout/"},
-        {"name": "The Financial", "url": "https://finchannel.com/?p=146033"}
-      ]
+        {
+          "name": "SIFCO press release (SEC filing)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000090168/000162828026080771/ex991jointpressrelease.htm"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/184176-arcline-to-take-sifco-private-in-230m-aerospace-buyout/"
+        },
+        {
+          "name": "The Financial",
+          "url": "https://finchannel.com/?p=146033"
+        }
+      ],
+      "numbers": {
+        "rows": [
+          {
+            "label": "EV / adjusted EBITDA",
+            "value": "12.8x",
+            "math": "$230M ÷ $17.9M (fiscal 2026)"
+          },
+          {
+            "label": "EV / sales",
+            "value": "2.2x",
+            "math": "$230M ÷ $106.8M (fiscal 2026)"
+          },
+          {
+            "label": "Premium to share price",
+            "value": "~90%",
+            "math": "$32.34 vs. $17.02 30-day average"
+          }
+        ],
+        "right": "Adjusted EBITDA jumped from $5.7 million to $17.9 million in one year. Arcline is betting that level holds and keeps growing as it adds capacity.",
+        "risk": "On the prior year's EBITDA the price would be about 40x. If fiscal 2026 was a peak, Arcline overpaid.",
+        "missing": "Reported net income was lifted by a one-time tax item, so EBITDA is the cleaner measure here."
+      }
     },
     {
       "buyer": "Masco",
@@ -51,16 +97,49 @@
       ],
       "question": "American Industrial Partners bought this business as part of PPG's paint unit in 2024 and has now sold off one piece. Why might selling a piece be worth more than keeping it?",
       "facts": [
-        {"label": "Buyer", "value": "Masco, Livonia, Michigan, through its Behr Paint Company"},
-        {"label": "Seller", "value": "The Pittsburgh Paints Co., a portfolio company of American Industrial Partners"},
-        {"label": "Business", "value": "Liquid Nails, Homax and Mulco brands, plus a plant in Temple, Texas"},
-        {"label": "Advisers", "value": "J.P. Morgan and Davis Polk (Masco); Ropes & Gray (Pittsburgh Paints)"}
+        {
+          "label": "Buyer",
+          "value": "Masco, Livonia, Michigan, through its Behr Paint Company"
+        },
+        {
+          "label": "Seller",
+          "value": "The Pittsburgh Paints Co., a portfolio company of American Industrial Partners"
+        },
+        {
+          "label": "Business",
+          "value": "Liquid Nails, Homax and Mulco brands, plus a plant in Temple, Texas"
+        },
+        {
+          "label": "Advisers",
+          "value": "J.P. Morgan and Davis Polk (Masco); Ropes & Gray (Pittsburgh Paints)"
+        }
       ],
       "sources": [
-        {"name": "Masco press release", "url": "https://www.businesswire.com/news/home/20261222321841/en/Masco-Buys-Liquid-Nails-Sells-BrassCraft-Manufacturing-Company-to-Sharpen-Focus-on-Core-Brands"},
-        {"name": "Pittsburgh Paints press release", "url": "https://www.businesswire.com/news/home/20261222260175/en/"},
-        {"name": "PCI Magazine", "url": "https://www.pcimag.com/articles/115661-masco-buys-pittsburgh-paints-adhesives-business-for-725-million"}
-      ]
+        {
+          "name": "Masco press release",
+          "url": "https://www.businesswire.com/news/home/20261222321841/en/Masco-Buys-Liquid-Nails-Sells-BrassCraft-Manufacturing-Company-to-Sharpen-Focus-on-Core-Brands"
+        },
+        {
+          "name": "Pittsburgh Paints press release",
+          "url": "https://www.businesswire.com/news/home/20261222260175/en/"
+        },
+        {
+          "name": "PCI Magazine",
+          "url": "https://www.pcimag.com/articles/115661-masco-buys-pittsburgh-paints-adhesives-business-for-725-million"
+        }
+      ],
+      "numbers": {
+        "rows": [
+          {
+            "label": "Price / yearly sales",
+            "value": "3.6x",
+            "math": "$725M ÷ about $200M in sales"
+          }
+        ],
+        "right": "Behr has to sell these brands through its existing stores and contractors, so sales grow without much new cost.",
+        "risk": "Masco paid with cash and new debt. If home repair spending slows, it carries more leverage into a weaker market.",
+        "missing": "Masco hasn't disclosed the business's EBITDA, so you can't tell yet whether 3.6x sales is cheap or rich."
+      }
     },
     {
       "buyer": "CIVC Partners",
@@ -78,16 +157,43 @@
       ],
       "question": "In a continuation vehicle, CIVC is effectively both the seller and the buyer. How can the investors in CIVC's old fund be sure they are getting a fair price?",
       "facts": [
-        {"label": "Target", "value": "Conshohocken, Pennsylvania"},
-        {"label": "Buyer", "value": "CIVC Partners, Chicago private equity firm focused on business services"},
-        {"label": "Earlier backers", "value": "CIVC since October 2022, alongside CEO Marcus Mayo and management"},
-        {"label": "Advisers", "value": "Kirkland & Ellis (legal counsel to CIVC)"}
+        {
+          "label": "Target",
+          "value": "Conshohocken, Pennsylvania"
+        },
+        {
+          "label": "Buyer",
+          "value": "CIVC Partners, Chicago private equity firm focused on business services"
+        },
+        {
+          "label": "Earlier backers",
+          "value": "CIVC since October 2022, alongside CEO Marcus Mayo and management"
+        },
+        {
+          "label": "Advisers",
+          "value": "Kirkland & Ellis (legal counsel to CIVC)"
+        }
       ],
       "sources": [
-        {"name": "Kirkland & Ellis", "url": "https://www.kirkland.com/news/press-release/2026/12/kirkland-represents-civc-on-closing-of-single-asset-continuation-vehicle-and-new-fund-vii-investment"},
-        {"name": "Mergers & Acquisitions", "url": "https://www.themiddlemarket.com/latest-news/civc-closes-cv-for-continuum-companies"},
-        {"name": "CIVC (2022 investment)", "url": "https://www.civc.com/?p=2015"}
-      ]
+        {
+          "name": "Kirkland & Ellis",
+          "url": "https://www.kirkland.com/news/press-release/2026/12/kirkland-represents-civc-on-closing-of-single-asset-continuation-vehicle-and-new-fund-vii-investment"
+        },
+        {
+          "name": "Mergers & Acquisitions",
+          "url": "https://www.themiddlemarket.com/latest-news/civc-closes-cv-for-continuum-companies"
+        },
+        {
+          "name": "CIVC (2022 investment)",
+          "url": "https://www.civc.com/?p=2015"
+        }
+      ],
+      "numbers": {
+        "rows": [],
+        "right": "Continuum keeps buying smaller HOA managers at lower prices than the combined company is worth.",
+        "risk": "In a continuation vehicle the firm sets the price it pays itself. A low price shortchanges old investors; a high one hurts new ones.",
+        "missing": "No price or multiple was disclosed. Look for whether an outside adviser gave a fairness opinion."
+      }
     }
   ],
   "hits": [
@@ -97,7 +203,10 @@
       "icon": "industrials",
       "type": "platform",
       "note": "A lower middle-market industrial investor buys a maker of boiler and heat-exchanger tubing sold as TEKtube, now renamed TEKtube Operating.",
-      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+      "source": {
+        "name": "Middle Market Growth",
+        "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"
+      }
     },
     {
       "buyer": "Cohere Beauty",
@@ -105,7 +214,10 @@
       "icon": "consumer",
       "type": "addon",
       "note": "CORE Industrial Partners' beauty contract manufacturer adds more production and packaging capacity for brands.",
-      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+      "source": {
+        "name": "Middle Market Growth",
+        "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"
+      }
     },
     {
       "buyer": "Stonebridge Partners",
@@ -113,7 +225,10 @@
       "icon": "construction",
       "type": "exit",
       "note": "Gladstone Investment sells a maker of seismic restraint and vibration control products it backed in 2020.",
-      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+      "source": {
+        "name": "Middle Market Growth",
+        "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"
+      }
     },
     {
       "buyer": "GTCR",
@@ -121,7 +236,10 @@
       "icon": "software",
       "type": "secondary",
       "note": "The week's large-cap deal: GTCR buys a majority stake in the insurance software company from Hellman & Friedman.",
-      "source": {"name": "Mergers & Acquisitions", "url": "https://www.themiddlemarket.com/latest-news/gtcr-buys-majority-stake-in-applied-systems-from-hellman-friedman"}
+      "source": {
+        "name": "Mergers & Acquisitions",
+        "url": "https://www.themiddlemarket.com/latest-news/gtcr-buys-majority-stake-in-applied-systems-from-hellman-friedman"
+      }
     },
     {
       "buyer": "Bridge Green Upcycle",
@@ -129,7 +247,10 @@
       "icon": "energy",
       "type": "exit",
       "note": "SER Capital Partners sells to a company that turns used lithium-ion batteries into energy storage, and takes a stake in the buyer.",
-      "source": {"name": "Middle Market Growth", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+      "source": {
+        "name": "Middle Market Growth",
+        "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"
+      }
     }
   ],
   "concept": {
@@ -141,12 +262,24 @@
       "Firms use it when they think a company still has room to grow. The catch is a conflict of interest, since the firm sits on both sides of the sale, so these deals usually come with an outside price check."
     ],
     "steps": [
-      {"when": "2022", "what": "CIVC's fund invests in Continuum"},
-      {"when": "2022 to 2026", "what": "Continuum grows, partly through acquisitions"},
-      {"when": "December 2026", "what": "A new CIVC vehicle buys Continuum from the old fund"}
+      {
+        "when": "2022",
+        "what": "CIVC's fund invests in Continuum"
+      },
+      {
+        "when": "2022 to 2026",
+        "what": "Continuum grows, partly through acquisitions"
+      },
+      {
+        "when": "December 2026",
+        "what": "A new CIVC vehicle buys Continuum from the old fund"
+      }
     ]
   },
   "context": [
-    {"name": "Middle Market Growth: PE Weekly, Dec. 18 to 24", "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"}
+    {
+      "name": "Middle Market Growth: PE Weekly, Dec. 18 to 24",
+      "url": "https://middlemarketgrowth.org/pe-weekly-december-18-24-2026/"
+    }
   ]
 }
